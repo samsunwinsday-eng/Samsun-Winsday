@@ -1,123 +1,83 @@
-(https://github.com/user-attachments/files/36022206/README_professional.md)
-<div align="center">
-
 # A. Samsun Winsday
 
-### Computer Science & Engineering Student
-**AI/ML · Data Science · Python Development · Intelligent Systems**
+**AI/ML Engineer · Data Scientists**
 
-*Building practical technology, learning continuously, and turning ideas into working solutions.*
+Building multi-agent AI platforms, multilingual voice interfaces, and end-to-end machine learning pipelines.
 
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
-
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat&color=2563eb&label=PROFILE+VIEWS)
-
-</div>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/samsunwinsday-eng)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1E293B?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/a-samsun-winsday-551aa3308)
+[![Email](https://img.shields.io/badge/Email-334155?style=flat-square&logo=gmail&logoColor=white)](mailto:samsunwinsday.com)
 
 ---
 
-## About
+### About
 
-I'm a Computer Science and Engineering student interested in building useful software and exploring how intelligent systems can solve real-world problems.
-
-My current learning path brings together **Python development, Data Science, Artificial Intelligence and Machine Learning**. I enjoy experimenting with ideas, developing project prototypes, understanding how systems work, and improving my engineering skills through hands-on practice.
-
-- 🎓 **Education:** B.E. Computer Science and Engineering
-- 🧠 **Primary interests:** AI/ML, Data Science, intelligent applications
-- 💻 **Development focus:** Python, SQL, APIs and application development
-- 🔐 **Also exploring:** Cybersecurity and responsible technology
-- 🌱 **Currently improving:** Machine learning workflows, data analysis and backend development
-- 🤝 **Interested in:** Learning collaborations, student projects and hackathons
+Computer Science undergraduate based in Thanjavur, focused on applied machine learning, multi-agent orchestration, and containerized web systems. Experienced in taking projects from exploratory data analysis and model tuning through to FastAPI backends and Docker deployments.
 
 ---
 
-## Technical Toolkit
+### Selected Work
 
-<div align="center">
+| Project | What it does | Stack | Outcome |
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Data Science & AI
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
-### Development & Tools
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-</div>
+| **VoiceMitra** | Standalone multilingual voice companion and HUD web interface supporting 16 language modes | JavaScript, Web Speech API, FastAPI, Docker | Real-time bi-directional STT/TTS with configurable LLM backends |
+| **NovaNexus AI** | Multi-agent orchestration platform integrating domain agents for fraud analysis and career mentoring | Python, FastAPI, LLM Orchestration | Unified NEXUS CORE routing across ShieldBot and SkillCraft AI |
+| **NILA X** | Centralized AI control dashboard connecting multiple assistants and automated workflows | Python, JavaScript, FastAPI | Consolidated multi-assistant execution and voice control in one workspace |
+| **Used Car Price Prediction** | End-to-end regression pipeline estimating Indian automotive resale values | Python, Scikit-learn, Pandas, Joblib | Trained and tuned Random Forest model on a 2,000-record dataset |
 
 ---
 
-## Projects & Experiments
+### Technical Skills
 
-> A selection of concepts and development work. Project descriptions will evolve as implementation and documentation progress.
-
-### 01 · NILA — Natural Intelligence & Learning Assistant
-A personal AI-assistant project focused on conversational interaction, voice capabilities, modular tools and user-controlled actions.
-
-**Exploring:** Python · Gemini API · Speech Processing · Modular Architecture · Permission-Based Actions
-
-### 02 · NILA Resolve
-A ticket-management and support dashboard prototype designed to track and organize support requests.
-
-**Exploring:** Python · Flask · SQLite · Dashboard Development
-
-### 03 · NexusAI — AI Agent Concepts
-An AI-agent project concept exploring coordinated assistants for digital safety, scam awareness and youth empowerment.
-
-**Focus areas:** Agent Workflows · Fraud Awareness · Safety-First AI · Practical User Support
+| Category | Technologies |
+| :--- | :--- |
+| **Languages & Databases** | Python, JavaScript, SQL, MySQL, HTML5, CSS3 |
+| **AI & Machine Learning** | Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn, Joblib, Ollama |
+| **Backend & Cloud** | FastAPI, REST APIs, Docker, Google Cloud CLI, XAMPP (Apache) |
+| **Developer Tools** | Git, GitHub, VS Code, PowerShell |
 
 ---
 
-## Current Learning Focus
+### Recognition
 
-- **Data Science:** Data cleaning, exploratory data analysis, visualization and working with datasets
-- **Machine Learning:** Core algorithms, model training, evaluation and practical applications
-- **Backend Development:** Python APIs, databases and application architecture
-- **Cybersecurity:** Security fundamentals, ethical practices and online safety
-- **Generative AI:** LLM-powered applications and AI-agent workflows
+- Completed intensive 6-month Data Science program covering Python, statistics, data visualization, and machine learning fundamentals
+- Coursework and hands-on focus in Cryptography, Network Security, and SQL injection vulnerability mitigation
+- [Add any hackathon placements, academic honors, or formal certifications]
 
 ---
 
-## GitHub Overview
+### Coding Profiles
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&hide_border=true&theme=github-dark-blue" alt="GitHub contribution streak" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&theme=github_dark" alt="Most used languages" />
-
-</div>
+- **GitHub:** [github.com/samsunwinsday-eng](https://github.com/samsunwinsday-eng)
 
 ---
 
-## Let's Connect
+### GitHub Activity
 
-I'm open to connecting with fellow students, developers, mentors and builders who enjoy learning and creating meaningful technology.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=samsunwinsday-eng&show_icons=true&hide_border=true&bg_color=0d1117&title_color=f8fafc&icon_color=94a3b8&text_color=cbd5e1" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=samsunwinsday-eng&show_icons=true&hide_border=true&bg_color=ffffff&title_color=0f172a&icon_color=475569&text_color=334155" />
+  <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=samsunwinsday-eng&show_icons=true&hide_border=true&bg_color=ffffff&title_color=0f172a&icon_color=475569&text_color=334155" />
+</picture>
 
-- **GitHub:** [YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)
-- **LinkedIn:** [Add your LinkedIn profile](YOUR_LINKEDIN_URL)
-- **Email:** [YOUR_EMAIL](mailto:YOUR_EMAIL)
-
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=samsunwinsday-eng&layout=compact&hide_border=true&bg_color=0d1117&title_color=f8fafc&text_color=cbd5e1" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=samsunwinsday-eng&layout=compact&hide_border=true&bg_color=ffffff&title_color=0f172a&text_color=334155" />
+  <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samsunwinsday-eng&layout=compact&hide_border=true&bg_color=ffffff&title_color=0f172a&text_color=334155" />
+</picture>
 
 ---
 
-*Learn with curiosity. Build with purpose. Improve with every iteration.*
+### Currently
 
-</div>
+- **Building:** Multi-agent orchestration workflows in NovaNexus AI and multilingual voice features in VoiceMitra
+- **Studying:** Cryptography, Network Security, and postgraduate preparation in Computer Science & AI
+- **Open to:** Software Engineering and AI/ML Engineering roles, internships, and technical collaborations
+
+---
+
+### Contact
+
+- **Email:** [samsunwinsday@gmail.com](mailto:samsunwinsaday@gmail.com)
+- **LinkedIn:** [linkedin.com/in/a-samsun-winsday-551aa3308](https://linkedin.com/in/a-samsun-winsday-551aa3308)
+- 
