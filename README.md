@@ -1,27 +1,26 @@
-[README.md](https://github.com/user-attachments/files/36021606/README.md)
-# Samsun-Winsday<div align="center">
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Your%20Name&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20AI%2FML%20Engineer%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=A.%20Samsun%20Winsday&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20Systems%20Builder&descAlignY=58&descSize=17"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+scalable+AI-driven+systems;Full+Stack+%2B+Machine+Learning+Engineer;Open+Source+Contributor;Turning+ideas+into+production" alt="Typing SVG" />
-
-<br/>
-
-![B.Tech](https://img.shields.io/badge/B.Tech-Computer%20Science-6D28D9?style=for-the-badge&logo=googlescholar&logoColor=white)
-![Location](https://img.shields.io/badge/based%20in-Your%20City-4C1D95?style=for-the-badge&logo=googlemaps&logoColor=white)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+Multi-Agent+AI+Systems;Voice+Interfaces+%26+Full-Stack+Web+Apps;End-to-End+Machine+Learning+Pipelines;Turning+Ideas+Into+Scalable+Products" alt="Typing SVG" />
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://yourportfolio.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourhandle)
-[![Email](https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@example.com)
-[![GitHub](https://img.shields.io/badge/GitHub-5B21B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yourusername)
+![Education](https://img.shields.io/badge/B.E.%20/%20B.Tech-Computer%20Science-0F172A?style=for-the-badge&logo=googlescholar&logoColor=38BDF8)
+![Location](https://img.shields.io/badge/based%20in-Thanjavur%2C%20India-0F172A?style=for-the-badge&logo=googlemaps&logoColor=38BDF8)
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=yourusername&color=6D28D9&style=for-the-badge&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/yourusername?style=for-the-badge&color=7C3AED&labelColor=1a1a2e)
-![Stars](https://img.shields.io/github/stars/yourusername?style=for-the-badge&color=8B5CF6&labelColor=1a1a2e)
+[![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8)](https://github.com/samsunwinsday-eng)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://linkedin.com/in/yourhandle)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8)](https://yourportfolio.com)
+[![Email](https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8)](mailto:you@example.com)
+
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=samsunwinsday-eng&color=0284C7&style=for-the-badge&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/samsunwinsday-eng?style=for-the-badge&color=0284C7&labelColor=0F172A)
+![Stars](https://img.shields.io/github/stars/samsunwinsday-eng?style=for-the-badge&color=38BDF8&labelColor=0F172A)
 
 </div>
 
@@ -34,275 +33,121 @@
 <div align="center">
 
 ```yaml
-name: Your Name
-role: Software Engineer · AI/ML Engineer · Full Stack Developer
-focus: Building performant, scalable, production-grade systems
-mindset: Product-driven engineering with deep technical craftsmanship
-```
+name: A. Samsun Winsday
+role: AI/ML Engineer · Full-Stack Developer · Systems Architect
+focus: Multi-agent AI orchestration, voice-driven HUDs, and predictive ML systems
+mindset: Builder-first prototyping with clean, production-ready execution
 
 </div>
-
-I'm a software engineer with a strong foundation in **full-stack development** and a specialized focus on **AI/ML systems** — from data pipelines to model deployment. I care about writing clean, maintainable code and designing architectures that scale gracefully under real-world load. My approach blends engineering rigor with product thinking: every system I build is designed around measurable user and business impact.
-
-**🔭 Open To:** Software Engineering roles · AI/ML Engineering roles · Full-Stack opportunities · Open-source collaboration · Freelance/contract work
-
----
-
-## 🛠️ Tech Stack
-
+I'm a developer and AI/ML builder focused on creating multi-agent AI platforms, multilingual voice companions, and end-to-end machine learning pipelines. From designing futuristic glassmorphic interfaces to engineering containerized backend APIs, I enjoy turning complex ideas into practical, high-impact software systems.
+🔭 Open To: AI/ML Engineering roles · Software Development internships · Research collaborations · Open-source projects
+🛠️ Tech Stack
 <div align="center">
-
-**Languages**
-
-![Python](https://skillicons.dev/icons?i=python) ![JavaScript](https://skillicons.dev/icons?i=js) ![TypeScript](https://skillicons.dev/icons?i=ts) ![Java](https://skillicons.dev/icons?i=java) ![C++](https://skillicons.dev/icons?i=cpp) ![Go](https://skillicons.dev/icons?i=go)
-
-**Frontend**
-
-![React](https://skillicons.dev/icons?i=react) ![Next.js](https://skillicons.dev/icons?i=nextjs) ![Tailwind](https://skillicons.dev/icons?i=tailwind) ![Vue](https://skillicons.dev/icons?i=vue) ![HTML5](https://skillicons.dev/icons?i=html) ![CSS3](https://skillicons.dev/icons?i=css)
-
-**Backend & Databases**
-
-![Node.js](https://skillicons.dev/icons?i=nodejs) ![Django](https://skillicons.dev/icons?i=django) ![FastAPI](https://skillicons.dev/icons?i=fastapi) ![PostgreSQL](https://skillicons.dev/icons?i=postgres) ![MongoDB](https://skillicons.dev/icons?i=mongodb) ![Redis](https://skillicons.dev/icons?i=redis)
-
-**Cloud, DevOps & Tooling**
-
-![AWS](https://skillicons.dev/icons?i=aws) ![Docker](https://skillicons.dev/icons?i=docker) ![Kubernetes](https://skillicons.dev/icons?i=kubernetes) ![GCP](https://skillicons.dev/icons?i=gcp) ![Git](https://skillicons.dev/icons?i=git) ![GithubActions](https://skillicons.dev/icons?i=githubactions)
-
+Languages & Querying
+Data Science & Machine Learning
+Backend, Cloud & DevOps
 </div>
-
----
-
-## 🤖 AI / ML Expertise
-
+🤖 AI / ML & Systems Expertise
 <div align="center">
-
-| Domain | Proficiency | Details |
-|---|:---:|---|
-| Machine Learning | ⭐⭐⭐⭐☆ | Supervised/unsupervised learning, scikit-learn, feature engineering |
-| Deep Learning | ⭐⭐⭐⭐☆ | PyTorch, TensorFlow, CNNs, RNNs, Transformers |
-| NLP | ⭐⭐⭐⭐☆ | Text classification, embeddings, LLM fine-tuning, RAG pipelines |
-| MLOps | ⭐⭐⭐☆☆ | Model serving, MLflow, CI/CD for ML, monitoring |
-| Data Engineering | ⭐⭐⭐⭐☆ | ETL pipelines, Spark, Airflow, data warehousing |
-
+| Domain | Proficiency | Core Tools & Capabilities |
+|---|---|---|
+| Machine Learning | ⭐⭐⭐⭐☆ | Supervised learning, Scikit-learn pipelines, feature engineering, RandomizedSearchCV |
+| Multi-Agent & LLM Systems | ⭐⭐⭐⭐☆ | Agent orchestration, local LLM deployment (Ollama), prompt & workflow routing |
+| Data Analysis & Visualization | ⭐⭐⭐⭐☆ | Pandas, NumPy, Matplotlib, Seaborn, statistical preprocessing |
+| Voice & Web Interfaces | ⭐⭐⭐⭐☆ | Web Speech API (STT/TTS), responsive glassmorphic UIs, real-time HUDs |
+| Backend & Containerization | ⭐⭐⭐☆☆ | FastAPI, REST APIs, Docker, MySQL, Google Cloud CLI |
 </div>
+🏗️ System Architecture Overview
+graph LR
+    A[User Voice / Web HUD] --> B[FastAPI Gateway]
+    B --> C{NEXUS CORE Orchestrator}
+    C --> D[VoiceMitra Multilingual Engine]
+    C --> E[ShieldBot Security Analyzer]
+    C --> F[SkillCraft Career Agent]
+    D & E & F --> G[(MySQL / Local LLM Backend)]
 
----
+🚀 Featured Projects
+<details open>
+<summary><b>🔹 VoiceMitra — Multilingual AI Voice Companion & Sci-Fi HUD</b></summary>
 
-## 🚀 Featured Projects
 
-<details>
-<summary><b>🔹 Project One — Intelligent Recommendation Engine</b></summary>
-<br/>
-
-Real-time recommendation system serving personalized content using collaborative filtering and deep learning ranking models.
-
+A standalone multilingual voice assistant and futuristic HUD web application supporting 16 language modes with real-time speech recognition and synthesis.
 | Attribute | Detail |
 |---|---|
-| **Stack** | Python, FastAPI, PyTorch, Redis, PostgreSQL |
-| **Scale** | 500K+ daily active users |
-| **Performance** | <100ms p95 inference latency |
-| **Security** | OAuth2, rate limiting, input sanitization |
-| **Impact** | +23% engagement lift in A/B testing |
-| **Repository** | [github.com/yourusername/project-one](https://github.com/yourusername/project-one) |
-
-Architected end-to-end from data ingestion to model serving, with an emphasis on low-latency inference and graceful degradation under load. Includes a feature store, offline training pipeline, and real-time serving layer.
-
+| Stack | JavaScript, HTML5, CSS3, Web Speech API, FastAPI, Docker |
+| Capabilities | 16 language modes, bi-directional STT/TTS, configurable LLM backends |
+| Deployment | Containerized with Docker for portable local and cloud execution |
+| Repository | github.com/samsunwinsday-eng |
 </details>
-
 <details>
-<summary><b>🔹 Project Two — Distributed Task Orchestration Platform</b></summary>
-<br/>
+<summary><b>🔹 NovaNexus AI — Multi-Agent Orchestration Platform</b></summary>
 
-A horizontally scalable job scheduling system supporting retries, dead-letter queues, and priority-based execution.
 
+A unified multi-agent AI ecosystem combining NEXUS CORE orchestration with specialized domain agents for cybersecurity and career guidance.
 | Attribute | Detail |
 |---|---|
-| **Stack** | Go, Kubernetes, RabbitMQ, PostgreSQL |
-| **Scale** | 1M+ jobs processed daily |
-| **Performance** | 99.95% uptime SLA |
-| **Security** | mTLS between services, RBAC |
-| **Impact** | Reduced infra costs by 30% |
-| **Repository** | [github.com/yourusername/project-two](https://github.com/yourusername/project-two) |
-
-Designed with fault tolerance as a first-class concern — includes automated failover, backpressure handling, and full observability via Prometheus/Grafana.
-
+| Stack | Python, FastAPI, LLM Orchestration, REST APIs |
+| Modules | ShieldBot (anti-fraud & threat analysis) · SkillCraft AI (career mentoring) |
+| Architecture | Modular agent routing with centralized context management |
+| Repository | github.com/samsunwinsday-eng |
 </details>
-
 <details>
-<summary><b>🔹 Project Three — Full-Stack SaaS Analytics Dashboard</b></summary>
-<br/>
+<summary><b>🔹 NILA X — Universal AI Control Dashboard</b></summary>
 
-Multi-tenant analytics platform with real-time data visualization and custom report building.
 
+A centralized command center connecting multiple AI assistants, automated workflows, and voice-driven controls inside a dark glassmorphic interface.
 | Attribute | Detail |
 |---|---|
-| **Stack** | Next.js, TypeScript, Node.js, MongoDB |
-| **Scale** | 200+ organizations onboarded |
-| **Performance** | Sub-second dashboard load times |
-| **Security** | JWT auth, tenant isolation, audit logging |
-| **Impact** | Cut manual reporting time by 80% |
-| **Repository** | [github.com/yourusername/project-three](https://github.com/yourusername/project-three) |
-
-Built a fully multi-tenant architecture from the ground up, with a focus on data isolation, extensibility, and a component library shared across the product.
-
+| Stack | Python, JavaScript, FastAPI, Web Audio/Speech APIs |
+| Design | Dark navy & electric cyan glassmorphic HUD for low-friction multitasking |
+| Repository | github.com/samsunwinsday-eng |
 </details>
+<details>
+<summary><b>🔹 Used Car Price Prediction — End-to-End ML Pipeline</b></summary>
 
----
 
-## 💼 Experience
-
-**Software Engineer** · Company Name
-`Jan 2024 — Present`
-
-Building and maintaining core backend services powering the company's flagship product.
-
-- Designed and shipped microservices handling millions of requests per day
-- Led migration from monolith to service-oriented architecture
-- Mentored junior engineers and established code review standards
-
-`Python` `Go` `Kubernetes` `PostgreSQL` `AWS`
-
-<br/>
-
-**Software Engineering Intern** · Company Name
-`May 2023 — Aug 2023`
-
-Contributed to the development of internal tooling and customer-facing features.
-
-- Built internal dashboards used by 50+ engineers
-- Improved test coverage from 60% to 90%
-
-`React` `Node.js` `Docker`
-
----
-
-## 🏆 Achievements
-
-<div align="center">
-
-| Recognition | Details |
+A complete regression modeling project trained on a 2,000-record Indian automotive dataset to estimate resale valuations accurately.
+| Attribute | Detail |
 |---|---|
-| 🥇 Hackathon Winner | 1st place, University Hackathon 2024 |
-| 📜 Published Research | Co-authored paper at [Conference Name] |
-| ⭐ Open Source | 1000+ combined stars across repositories |
-| 🎓 Dean's List | Academic excellence, 4 consecutive semesters |
-
-</div>
-
----
-
-## 📜 Certifications
-
-**AWS**
-
-![AWS Certified Solutions Architect](https://img.shields.io/badge/AWS%20Certified-Solutions%20Architect-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
-
-**Oracle**
-
-![Oracle Certified Professional](https://img.shields.io/badge/Oracle%20Certified-Java%20Professional-F80000?style=flat-square&logo=oracle&logoColor=white)
-
-**NPTEL**
-
-![NPTEL](https://img.shields.io/badge/NPTEL-Data%20Structures%20%26%20Algorithms-6D28D9?style=flat-square&logo=googlescholar&logoColor=white)
-
-**Cisco**
-
-![Cisco](https://img.shields.io/badge/Cisco-Networking%20Basics-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
-
----
-
-## 💻 Coding Profiles
-
+| Stack | Python, Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn, Joblib |
+| Methodology | Automated preprocessing pipeline, Random Forest Regressor, RandomizedSearchCV tuning |
+| Deliverables | Serialized model artifact, exploratory data analysis, and full documentation |
+| Repository | github.com/samsunwinsday-eng |
+</details>
+🏆 Milestones & Focus
 <div align="center">
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-500%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/yourusername)
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://geeksforgeeks.org/user/yourusername)
-[![HackerRank](https://img.shields.io/badge/HackerRank-5%20Star-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://hackerrank.com/yourusername)
-[![CodeChef](https://img.shields.io/badge/CodeChef-4%20Star-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://codechef.com/users/yourusername)
-
+| Area | Details |
+|---|---|
+| 🎓 Data Science Program | Completed intensive 6-month Data Science curriculum (Python, Statistics, ML, Visualization) |
+| 🤖 AI Systems Builder | Architected end-to-end multi-agent platforms, voice HUDs, and containerized ML services |
+| 🔐 Security Foundations | Hands-on study of Cryptography, Network Security, and SQL injection mitigation |
+| 🌍 Global Readiness | Preparing for postgraduate studies in Computer Science & AI |
 </div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=8B5CF6&text_color=c9d1d9" width="49%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=yourusername&theme=tokyonight&hide_border=true&background=0d1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" width="49%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&text_color=c9d1d9" width="49%"/>
-
-</div>
-
----
-
-## 🏅 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=yourusername&theme=nord&no-frame=true&no-bg=true&margin-w=15&column=7"/>
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=yourusername&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=A78BFA&line=8B5CF6&point=ffffff"/>
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/yourusername/yourusername/output/github-contribution-grid-snake-dark.svg"/>
-
-</div>
-
----
-
-## 🎯 Current Focus
-
-```yaml
-learning:
-  - Advanced distributed systems design
-  - LLM fine-tuning and RAG architectures
+🎯 Current Focus
 building:
-  - An open-source developer productivity tool
-  - A personal AI research lab
-exploring:
-  - Rust for systems programming
-  - Edge computing and WebAssembly
+  - VoiceMitra multilingual voice engine & HUD refinements
+  - NovaNexus AI multi-agent orchestration workflows
+learning:
+  - Advanced LLM fine-tuning, RAG architectures, and production MLOps
+  - Cryptography & Network Security fundamentals
 open_to:
-  - Full-time Software/AI Engineering roles
-  - Collaborations and open-source contributions
-```
+  - AI/ML & Software Engineering internships
+  - Collaborative AI hackathons and open-source contributions
 
----
-
-## 📫 Connect
-
+📊 GitHub Analytics
 <div align="center">
-
-[![Gmail](https://img.shields.io/badge/Gmail-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@example.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourhandle)
-[![GitHub](https://img.shields.io/badge/GitHub-5B21B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yourusername)
-[![Portfolio](https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://yourportfolio.com)
-
+<img src="https://github-readme-stats.vercel.app/api?username=samsunwinsday-eng&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38BDF8&icon_color=0284C7&text_color=c9d1d9" width="49%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=samsunwinsday-eng&theme=tokyonight&hide_border=true&background=0d1117&ring=0284C7&fire=38BDF8&currStreakLabel=38BDF8" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samsunwinsday-eng&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38BDF8&text_color=c9d1d9" width="49%"/>
 </div>
-
----
-
+📈 Contribution Activity
 <div align="center">
-
-*"Code is the closest thing we have to magic — write it with intention."*
-
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=samsunwinsday-eng&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=38BDF8&line=0284C7&point=ffffff"/>
+</div>
+📫 Connect
+<div align="center">
+</div>
+<div align="center">
+"Engineering intelligent systems where clean architecture meets intuitive design."
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer"/>
-
 </div>
